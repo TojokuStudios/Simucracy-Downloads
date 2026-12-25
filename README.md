@@ -21,3 +21,11 @@ The game is a single HTML file. It needs no installation and no internet connect
 ## Bugs and feedback
 
 Please report bugs and translation errors at [r/simucracy](https://www.reddit.com/r/simucracy/).
+
+## Copyright
+
+© 2026 Tojoku Studios. Republishing only with permission.
+
+This also applies to parts of the game and to modified versions. Please send requests to [support@simucracy.com](mailto:support@simucracy.com).
+
+Third-party fonts, images and software components in the game are covered by their own licences. Only the terms of those licences apply to them.
