@@ -1,22 +1,22 @@
-# Simucracy – Downloads
+# Simucracy – Offline downloads
 
-Simucracy is a free browser game about constitutions and government: you write the constitution of a state and then govern it month by month.
+Simucracy is a free browser game about constitutions and government. Write a constitution, lead a party or watch a government run the country month by month.
 
-This repository only contains finished versions of the game, for everyone who cannot reach [simucracy.com](https://simucracy.com).
+## Download and play
 
-## Download
+1. Open the [latest release](https://github.com/TojokuStudios/Simucracy-Downloads/releases/latest).
+2. Under **Assets**, download the file ending in `-Offline.html`. The source code archives do not contain the game.
+3. Double-click the HTML file to open it in your browser. Keep the file to play again.
 
-1. Open [Releases](../../releases) and pick the newest version.
-2. Under **Assets**, download the file `Simucracy-Beta-…-Offline.html`.
-3. Double-click the file. The game opens in your browser.
+The whole game fits in one HTML file. You can play without installing anything or connecting to the internet. If you prefer to play online, visit [simucracy.com](https://simucracy.com).
 
-The game is a single HTML file. It needs no installation and no internet connection, and it contains all five languages (English, German, Russian, French and Spanish).
+Beta 1.1.3 and later support English, German, Russian, French, Spanish, Dutch and Luxembourgish. You can switch languages during play.
 
-## Good to know
+## Keep your saves when you update
 
-- Save games stay in the browser you play in. Save games from simucracy.com are not carried over automatically, but you can export a game to a file and load it in the other version.
-- The file works best on a computer. On phones and tablets, whether a downloaded HTML file opens depends on the browser.
-- If GitHub is slow, simply try the download again later.
+Your browser stores saved games locally. Before changing versions or moving between the website and the offline game, export your save to a file. Open the other version and load that file to continue. Keep the original save in case you want to go back.
+
+The offline game works best on a computer. On phones and tablets, your browser may restrict opening downloaded HTML files.
 
 ## Bugs and feedback
 
